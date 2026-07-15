@@ -3,7 +3,7 @@ from sqlalchemy.orm import Session
 from database import engine, Base, get_db
 import schemas, crud
 
-# Create database tables
+
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="Course Enrollment API")
